@@ -1,0 +1,6 @@
+# IDE
+*.lnk
+__pycache__/
+*.pyc
+node_modules/
+.env
